@@ -1,0 +1,119 @@
+.contact-section {
+  padding: 60px 10%;
+  background-color: #fff;
+  color: #333;
+  text-align: left;
+}
+
+.contact-section h2 {
+  color: #1e5ddb;
+  font-size: 2rem;
+  margin-bottom: 10px;
+}
+
+.contact-section p {
+  color: #666;
+  margin-bottom: 40px;
+  line-height: 1.5;
+}
+
+.form-row {
+  display: flex;
+  gap: 20px;
+  margin-bottom: 20px;
+}
+
+.form-group {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.form-group label {
+  font-weight: bold;
+  font-size: 0.9rem;
+  margin-bottom: 8px;
+}
+
+.req { color: red; }
+
+.form-group input, .form-group select, .form-group textarea {
+  padding: 12px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  font-size: 1rem;
+}
+
+/* Split layout for Message and Options */
+.form-row.split {
+  align-items: flex-start;
+}
+
+.form-options {
+  flex: 1;
+  padding-left: 20px;
+}
+
+.option-block {
+  margin-bottom: 20px;
+}
+
+.option-block label {
+  display: block;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.radio-group, .checkbox-group {
+  display: flex;
+  gap: 15px;
+}
+
+.radio-group label, .checkbox-group label {
+  font-weight: normal;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.submit-btn {
+  background-color: #1e5ddb;
+  color: white;
+  padding: 12px 40px;
+  border: none;
+  border-radius: 6px;
+  font-size: 1rem;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.success-banner {
+  background: #e6ffed;
+  color: #28a745;
+  padding: 15px;
+  border: 1px solid #28a745;
+  border-radius: 6px;
+  margin-bottom: 20px;
+}
+@media (max-width: 768px) {
+  .form-row {
+    flex-direction: column; /* Stacks Name/Email and City/Phone */
+    gap: 15px;
+  }
+
+  .form-row.split {
+    flex-direction: column;
+  }
+
+  .form-options {
+    padding-left: 0;
+    margin-top: 20px;
+  }
+
+  .radio-group, .checkbox-group {
+    flex-direction: column; /* Stacks the tiny radio buttons */
+    gap: 10px;
+  }
+}

@@ -1,0 +1,56 @@
+.table-section {
+  padding: 50px 5%;
+  background-color: #fff;
+}
+
+.table-intro {
+  text-align: left;
+  margin-bottom: 20px;
+}
+
+.table-intro h2 {
+  color: #1e5ddb;
+  font-size: 1.8rem;
+}
+
+.planet-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-family: sans-serif;
+  font-size: 0.9rem;
+}
+
+/* Table header section */
+.planet-table thead th {
+  background-color: #1e5ddb;
+  color: white;
+  padding: 15px;
+  border: 1px solid #1545a8;
+}
+
+.planet-table td {
+  padding: 12px;
+  border: 1px solid #e0e7ff;
+  text-align: center;
+}
+
+/* the blue side of the table, the categiry and sub category */
+.category-cell, .sub-category-cell {
+  background-color: #eef2ff;
+  color: #333;
+  font-weight: bold;
+}
+
+.planet-table tr:hover {
+  background-color: #f9faff;
+}
+@media (max-width: 768px) {
+  .table-wrapper {
+    overflow-x: auto; /* Enables horizontal scrolling on mobile*/
+    -webkit-overflow-scrolling: touch;
+  }
+  
+  .planet-table {
+    min-width: 600px; /* Forces the table to stay wide so it doesn't shrink */
+  }
+}

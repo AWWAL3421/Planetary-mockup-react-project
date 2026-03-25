@@ -1,0 +1,77 @@
+.main-footer {
+  background-color: #020817; /* Very dark blue/black */
+  color: #ffffff;
+  padding: 60px 10% 20px 10%;
+  border-top: 1px solid #111;
+}
+
+.footer-container {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap; /* Helps with responsiveness later */
+  gap: 40px;
+  margin-bottom: 40px;
+}
+
+.footer-brand {
+  flex: 2;
+  min-width: 250px;
+}
+
+.footer-brand h3 {
+  font-size: 1.5rem;
+  margin-bottom: 15px;
+  color: #fff;
+}
+
+.footer-brand h3 span {
+  color: #1e5ddb; /* That same blue we used for the form/table */
+}
+
+.footer-brand p {
+  color: #8892b0;
+  line-height: 1.6;
+  max-width: 400px;
+}
+
+.footer-links {
+  flex: 3;
+  display: flex;
+  justify-content: space-around;
+  gap: 20px;
+}
+
+.link-column h4 {
+  color: #fff;
+  margin-bottom: 20px;
+  font-size: 1rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.link-column ul {
+  list-style: none;
+  padding: 0;
+}
+
+.link-column ul li {
+  margin-bottom: 10px;
+}
+
+.link-column ul li a {
+  color: #8892b0;
+  text-decoration: none;
+  transition: color 0.3s;
+}
+
+.link-column ul li a:hover {
+  color: #1e5ddb;
+}
+
+.footer-bottom {
+  text-align: center;
+  border-top: 1px solid #1a1a1a;
+  padding-top: 20px;
+  color: #444;
+  font-size: 0.85rem;
+}

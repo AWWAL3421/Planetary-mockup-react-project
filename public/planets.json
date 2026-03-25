@@ -1,0 +1,47 @@
+[
+  {
+    "planet": "Mercury",
+    "distanceFromSun": 57.9,
+    "image": "/assets/mercury.jpg"
+  },
+  {
+    "planet": "Venus",
+    "distanceFromSun": 108.2,
+    "image": "/assets/venus.jpg"
+  },
+  {
+    "planet": "Earth",
+    "distanceFromSun": 149.6,
+    "image": "/assets/earth.jpg"
+  },
+  {
+    "planet": "Mars",
+    "distanceFromSun": 227.9,
+    "image": "/assets/mars.jpg"
+  },
+  {
+    "planet": "Jupiter",
+    "distanceFromSun": 778.6,
+    "image": "/assets/jupiter.jpg"
+  },
+  {
+    "planet": "Saturn",
+    "distanceFromSun": 1433.5,
+    "image": "/assets/saturn.jpg"
+  },
+  {
+    "planet": "Uranus",
+    "distanceFromSun": 2872.5,
+    "image": "/assets/uranus.jpg"
+  },
+  {
+    "planet": "Neptune",
+    "distanceFromSun": 4495.1,
+    "image": "/assets/neptune.jpg"
+  },
+  {
+    "planet": "Pluto",
+    "distanceFromSun": 5906.4,
+    "image": "/assets/pluto.jpg"
+  }
+]
